@@ -1,4 +1,4 @@
-Fisch Macro v19 - How to use
+Fisch Macro - How to use
 ============================
 
 1. Install Python (https://www.python.org/downloads/)
@@ -9,13 +9,11 @@ Fisch Macro v19 - How to use
 
 3. Start the macro:
    Double-click fisch_macro_v19.py
-   or: py fisch_macro_v19.py
+   or: py fisch_macro.py
    Drag the window by its top bar, "—" collapses it.
 
 4. Language:
-   English is the default. Change it under "Settings" -> "Language"
-   (English, Deutsch, Español, Français, Português, Polski, Türkçe, Русский).
-   Your choice is saved.
+   English is the default
 
 5. Tabs:
    - Macro:    start/stop, status, fish caught, fish per hour, runtime
